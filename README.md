@@ -1,0 +1,1 @@
+kafka-cassandra.py needs java 17
