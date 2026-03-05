@@ -46,7 +46,7 @@ try:
         producer.send("metrics.telemetry", data).add_callback(
             on_send_success
         ).add_errback(on_send_error)
-        time.sleep(1)
+        time.sleep(0.1)
 except KeyboardInterrupt:
     print("Stopping producer...")
 finally:
